@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "axios": "^1.7.3",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-useragent": "^1.0.15",
+    "multer": "^1.4.5-lts.1",
+    "node-schedule": "^2.1.1",
+    "undici": "^6.19.7",
+    "wio.db": "^4.0.22"
+  },
+  "name": "base-api-template-js",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
